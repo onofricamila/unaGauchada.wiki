@@ -1,6 +1,7 @@
 #**unaGauchada**
 ***
-*  ##**Grupo**: 07
+##**Información de Grupo**: 
+*  Nº: 07
 *  Nombre del grupo: We Code - Development
 *  Integrantes:
 Raimondi Sebastián,
