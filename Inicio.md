@@ -17,5 +17,5 @@ Onofri Camila.
 
 + Cuestionario [click aquí](https://docs.google.com/document/d/1qRbEB3so3S7KmUvTrOoNVebr4sMTNXxutmupwfdHYUI/edit) 
 
-+ SRS 830 - unaGacuchada [click aquí](http://www.destinodelenlace.com) 
++ SRS 830 - unaGacuchada [click aquí](https://docs.google.com/document/d/1k_o21sc1qV0HgmcuTddzD8P3KFLqlAM_bC6HLitGFWU/edit) 
 
