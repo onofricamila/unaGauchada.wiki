@@ -1,0 +1,18 @@
+#unaGauchada
+
+##Grupo: 07
+Nombre del grupo: We Code - Development
+Integrantes:
+Raimondi, Sebastián
+Liptak, Franco Emanuel
+Onofri, Camila 
+##Documentación: ###Primera entrega
+
++ Primera entrevista [click aquí](https://docs.google.com/document/d/15ruJ6Y_LMcbVyotloUTm_YkiqF-pJ0TNiw6hOBWjrlk/edit) 
+
++ Segunda entrevista [click aquí](https://docs.google.com/document/d/1Jdtw1yNk_m8S6YT3VXccrYLasfvTvM_k87fFfvdLc7Q/edit) 
+
++ Cuestionario [click aquí](https://docs.google.com/document/d/1qRbEB3so3S7KmUvTrOoNVebr4sMTNXxutmupwfdHYUI/edit) 
+
++ SRS 830 - unaGacuchada [click aquí](http://www.destinodelenlace.com) 
+
