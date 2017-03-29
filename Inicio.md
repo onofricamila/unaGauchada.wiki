@@ -2,7 +2,7 @@
 ***
 ##**Información de Grupo**: 
 *  Nº: 07
-*  Nombre del grupo: We Code - Development
+*  Nombre: We Code - Development
 *  Integrantes:
 Raimondi Sebastián,
 Liptak Franco Emanuel,
