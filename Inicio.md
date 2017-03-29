@@ -1,13 +1,14 @@
-#unaGauchada
+#**unaGauchada**
 ***
-*  ##Grupo: 07
+*  ##**Grupo**: 07
 *  Nombre del grupo: We Code - Development
 *  Integrantes:
 Raimondi, Sebastián
 Liptak, Franco Emanuel
 Onofri, Camila 
 ***
-##Documentación: ###Primera entrega
+##**Documentación**: 
+1. ###_Primera entrega_
 
 + Primera entrevista [click aquí](https://docs.google.com/document/d/15ruJ6Y_LMcbVyotloUTm_YkiqF-pJ0TNiw6hOBWjrlk/edit) 
 
