@@ -15,7 +15,7 @@ Onofri Camila.
 
 + Segunda entrevista [click aquí](https://docs.google.com/document/d/1Jdtw1yNk_m8S6YT3VXccrYLasfvTvM_k87fFfvdLc7Q/edit) 
 
-+ Cuestionario [click aquí](https://docs.google.com/document/d/1qRbEB3so3S7KmUvTrOoNVebr4sMTNXxutmupwfdHYUI/edit) 
++ Cuestionario [click aquí](https://docs.google.com/document/d/1qRbEB3so3S7KmUvTrOoNVebr4sMTNXxutmupwfdHYUI/edit?usp=sharing) 
 
 + SRS 830 - unaGacuchada [click aquí](https://docs.google.com/document/d/1k_o21sc1qV0HgmcuTddzD8P3KFLqlAM_bC6HLitGFWU/edit) 
 
