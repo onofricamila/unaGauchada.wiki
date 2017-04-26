@@ -19,3 +19,7 @@ Onofri Camila.
 
 + SRS 830 - unaGacuchada [click aquí](https://docs.google.com/document/d/1k_o21sc1qV0HgmcuTddzD8P3KFLqlAM_bC6HLitGFWU/edit?usp=sharing) 
 
+1. ###_Segunda entrega_
+
++ Modelo Entidad-Relación [click aquí](https://drive.google.com/file/d/0B-Mz_CsR4RCASmRsZGt1QVZMbGM/view?usp=sharing) 
+
