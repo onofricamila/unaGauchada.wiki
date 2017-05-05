@@ -13,10 +13,12 @@ Onofri Camila.
 1.###**_Primer entrega_**
 
 + Primer entrevista [v1](https://docs.google.com/document/d/15ruJ6Y_LMcbVyotloUTm_YkiqF-pJ0TNiw6hOBWjrlk/edit?usp=sharing) 
+[v2](https://docs.google.com/document/d/1FCh7K08oTMPCxRlI8iGPNgOx8ZE1srwHM6IMUI3xFhg/edit?usp=sharing)
 
-+ Segunda entrevista [v1](https://docs.google.com/document/d/1Jdtw1yNk_m8S6YT3VXccrYLasfvTvM_k87fFfvdLc7Q/edit?usp=sharing) 
++ Segunda entrevista [v1](https://docs.google.com/document/d/1Jdtw1yNk_m8S6YT3VXccrYLasfvTvM_k87fFfvdLc7Q/edit?usp=sharing) [v2](https://docs.google.com/document/d/1zpSrZBp3p6BGRtfnCqPIU_oFPt5-kuA7z6z9eS2azcE/edit?usp=sharing) 
 
 + Cuestionario [v1](https://docs.google.com/document/d/1qRbEB3so3S7KmUvTrOoNVebr4sMTNXxutmupwfdHYUI/edit?usp=sharing) 
+[v2](https://docs.google.com/document/d/1qRbEB3so3S7KmUvTrOoNVebr4sMTNXxutmupwfdHYUI/edit?usp=sharing)
 
 + SRS 830 - unaGacuchada [v1](https://docs.google.com/document/d/1k_o21sc1qV0HgmcuTddzD8P3KFLqlAM_bC6HLitGFWU/edit?usp=sharing) 
 
