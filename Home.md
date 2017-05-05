@@ -20,7 +20,7 @@ Onofri Camila.
 + Cuestionario [v1](https://docs.google.com/document/d/1qRbEB3so3S7KmUvTrOoNVebr4sMTNXxutmupwfdHYUI/edit?usp=sharing) 
 [v2](https://docs.google.com/document/d/1qRbEB3so3S7KmUvTrOoNVebr4sMTNXxutmupwfdHYUI/edit?usp=sharing)
 
-+ SRS 830 - unaGacuchada [v1](https://docs.google.com/document/d/1k_o21sc1qV0HgmcuTddzD8P3KFLqlAM_bC6HLitGFWU/edit?usp=sharing) 
++ SRS 830 - unaGacuchada [v1](https://docs.google.com/document/d/1k_o21sc1qV0HgmcuTddzD8P3KFLqlAM_bC6HLitGFWU/edit?usp=sharing) [v2](https://docs.google.com/document/d/1viiV_8VSW3oWic-jBlcJXakO4bvq8b58F3f7SBqFmno/edit?usp=sharing)
 
 
 2.###**_Segunda entrega_**
