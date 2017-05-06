@@ -27,3 +27,8 @@ Onofri Camila.
 
 + Modelo Entidad-Relación [v1](https://drive.google.com/file/d/0B-Mz_CsR4RCASmRsZGt1QVZMbGM/view?usp=sharing) 
 
+3.###**_Tercer entrega_**
+
++ Plan de Gestión de Proyectos [v1](https://docs.google.com/document/d/1IrwfXDQK9h2tHdkYWCGK_Qy7buWhHBEaq4lcbExEZFM/edit?usp=sharing) 
++ Administración del Tratamiento de Riesgos [v1](https://docs.google.com/document/d/1lJwM0G9yCqscE05an4Elr2L61HDkGjM-i-rImGY-Mh8/edit?usp=sharing) 
+
