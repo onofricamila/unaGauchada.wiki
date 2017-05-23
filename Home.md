@@ -25,7 +25,8 @@ Onofri Camila.
 
 2.###**_Segunda entrega_**
 
-+ Modelo Entidad-Relación [v1](https://drive.google.com/file/d/0B-Mz_CsR4RCASmRsZGt1QVZMbGM/view?usp=sharing) 
++ Modelo Entidad-Relación [v1](https://drive.google.com/file/d/0B-Mz_CsR4RCASmRsZGt1QVZMbGM/view?usp=sharing)
+[v2](https://drive.google.com/file/d/0B-Mz_CsR4RCAV3ItaURaXzVvUzg/view?usp=sharing) 
 
 3.###**_Tercer entrega_**
 
