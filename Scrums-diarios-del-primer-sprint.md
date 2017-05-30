@@ -48,7 +48,9 @@ Además, se realizaron modificaciones en la HU _“Iniciar sesión”_.
 **3. ¿Qué problemas impiden mi progreso?**
  
 Se han presentado inconvenientes en el desarrollo de _“Crear Gauchada”_ debido a distintas comprobaciones que hay que realizar. Por ende, la implementación no se finalizó en el día.
- 
+
+----
+
 # **Scrum del día jueves 25/05/2017.**
  
 **1.¿En qué trabajé ayer?**
@@ -62,7 +64,9 @@ En el día de hoy se modifica la implementación de _“Crear cuenta”_, para a
 **3. ¿Qué problemas impiden mi progreso?**
  
 No se han presentado inconvenientes.
- 
+
+----
+
 # **Scrum del día viernes 26/05/2017.**
  
 **1.¿En qué trabajé ayer?**
@@ -77,7 +81,9 @@ Se implementa la HU _“Visualizar todas las gauchadas”_, de la cual el diseñ
 **3. ¿Qué problemas impiden mi progreso?**
  
 Durante la corrección de detalles de la implementación han surgido distintos errores inesperados que han retrasado el avance.
- 
+
+----
+
 # **Scrum del día sábado 27/05/2017.**
  
 **1.¿En qué trabajé ayer?**
@@ -95,7 +101,9 @@ Se comienza la implementación de _“Ver detalle de una gauchada”_ y _“Filt
  
 Ha sido dificultoso llegar al diseño deseado por parte del equipo, para cada funcionalidad tratada en el día.
 Se han presentado problemas en el manejo de las ciudades a mostrar como sugerencia en la HU _“Crear gauchada”_.
- 
+
+----
+
 # **Scrum del día domingo 28/05/2017.**
  
 **1.¿En qué trabajé ayer?**
@@ -112,6 +120,8 @@ Se muestran comentarios en _“Ver detalle de una gauchada”_.
 **3. ¿Qué problemas impiden mi progreso?**
  
 Uno de los desarrolladores ha tenido inconvenientes en el manejo de la base de datos.
+
+----
 
 # **Scrum del día martes 30/05/2017.**
  
