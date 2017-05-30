@@ -112,3 +112,18 @@ Se muestran comentarios en _“Ver detalle de una gauchada”_.
 **3. ¿Qué problemas impiden mi progreso?**
  
 Uno de los desarrolladores ha tenido inconvenientes en el manejo de la base de datos.
+
+# **Scrum del día martes 30/05/2017.**
+ 
+**1.¿En qué trabajé ayer?**
+ 
+Se han realizado distintos cambios en implementaciones de HU, a fin de darlas por finalizadas. 
+ 
+**2. ¿En qué voy a trabajar hoy?**
+ 
+Se ha hecho una revisión general de todas las implementaciones, en las cuales se han encontrado distintos defectos en implementaciones.
+A su vez, se ha planteado también, distintos puntos de vista en ciertos detalles estéticos, de los cuales se han tomado decisiones.
+ 
+**3. ¿Qué problemas impiden mi progreso?**
+ 
+Si bien los cambios han sido varios, y en distintas secciones del sistema, no se han presentado inconvenientes.
