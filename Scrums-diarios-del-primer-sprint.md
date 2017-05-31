@@ -137,3 +137,19 @@ A su vez, se ha planteado también, distintos puntos de vista en ciertos detalle
 **3. ¿Qué problemas impiden mi progreso?**
  
 Si bien los cambios han sido varios, y en distintas secciones del sistema, no se han presentado inconvenientes.
+
+----
+
+# **Scrum del día miércoles 31/05/2017.**
+ 
+**1.¿En qué trabajé ayer?**
+ 
+Se realizó una revisión general y se corrigieron errores.
+ 
+**2. ¿En qué voy a trabajar hoy?**
+ 
+Sigue la revisión general, y correccion de errores.
+ 
+**3. ¿Qué problemas impiden mi progreso?**
+ 
+No se han presentado inconvenientes.
