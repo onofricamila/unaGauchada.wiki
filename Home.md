@@ -30,6 +30,6 @@ Onofri Camila.
 
 3.###**_Tercer entrega_**
 
-+ Plan de Gestión de Proyectos [v1](https://docs.google.com/document/d/1IrwfXDQK9h2tHdkYWCGK_Qy7buWhHBEaq4lcbExEZFM/edit?usp=sharing) 
++ Plan de Gestión de Proyectos [v1](https://docs.google.com/document/d/1IrwfXDQK9h2tHdkYWCGK_Qy7buWhHBEaq4lcbExEZFM/edit?usp=sharing) [v2](https://docs.google.com/document/d/1Lcgl86mCG5n5flQNKYgwQvt7e6RRmC6fpu6oM6aLLKQ/edit?usp=sharing)
 + Administración del Tratamiento de Riesgos [v1](https://docs.google.com/document/d/1lJwM0G9yCqscE05an4Elr2L61HDkGjM-i-rImGY-Mh8/edit?usp=sharing) 
 
