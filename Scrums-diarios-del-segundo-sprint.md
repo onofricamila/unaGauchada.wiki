@@ -59,3 +59,69 @@ Hoy se solucionará el problema en "Comentar gauchada". Además, se implementar�
 **3. ¿Qué problemas impiden mi progreso?**
 
 Ha demandado mucho tiempo solucionar el error en "Comentar gauchadas".
+
+-----
+
+# **Scrum del día viernes 23/06/2017.**
+
+**1. ¿En qué trabajé ayer?**
+
+Ayer se realizó una reunion entre los participantes del equipo, a fin de detectar posibles errores, y caracteristicas que aún no han sido incluidas en la implementación de las distintas historias de usuario.
+
+**2. ¿En qué voy a trabajar hoy?**
+
+Hoy se comenzará a arreglar los errores que han sido detectados en la reunión de ayer. Por ejemplo, se agrega un mensaje que indica a un gaucho que se ha postulado para ayudar en una gauchada. También se arreglan errores presentados en la caducidad de las gauchadas.
+
+**3. ¿Qué problemas impiden mi progreso?**
+
+Gracias a la reunión y planificación, no se han presentado problemas.
+
+---------------------------
+
+# **Scrum del día sábado 24/06/2017.**
+
+**1. ¿En qué trabajé ayer?**
+
+Ayer se comenzaron a arreglar errores encontrados en las distintas implementaciones.
+
+**2. ¿En qué voy a trabajar hoy?**
+
+Se terminará la implementación de la historia de usuario "Aceptar ayuda", en la cual, se enviarán mails para lograr la comunicación entre el gaucho, y la persona que pidió la gauchada.
+También se arreglarán errores en la publicación de comentarios, reputación, y temas relacionados puramente a lo visual.
+Se terminará la historia de usuario "Visualizar gauchadas en las que me postule".
+
+**3. ¿Qué problemas impiden mi progreso?**
+
+Se han presentado muchos errores, los cuales han demandado bastante tiempo para solucionar.
+
+------------------------------
+
+# **Scrum del día lunes 26/06/2017.**
+
+**1. ¿En qué trabajé ayer?**
+
+Nuevamente, se ha hecho un recuento de qué detalles están aún sin finalizar.
+
+**2. ¿En qué voy a trabajar hoy?**
+
+Se realizan multiples correcciones, tanto visuales como de funcionalidades, a fin de respetar los requerimientos para la implementación de cada historia de usuario.
+
+**3. ¿Qué problemas impiden mi progreso?**
+
+Si bien no se han presentado problemas en la resolución de cada error, si han sido muchos, y por ende, se ha demorado mucho tiempo.
+
+--------------------------------
+
+# **Scrum del día miércoles 28/06/2017.**
+
+**1. ¿En qué trabajé ayer?
+
+Se han planteado mejoras a historias ya implementadas.
+
+**2. ¿En qué voy a trabajar hoy?**
+
+Se realizan algunas animaciones, y se arregla un error en "Responder comentario".
+
+**3. ¿Qué problemas impiden mi progreso?**
+
+Se han llevado a cabo las tareas sin problema alguno.⁠⁠⁠⁠
