@@ -114,7 +114,7 @@ Si bien no se han presentado problemas en la resolución de cada error, si han s
 
 # **Scrum del día miércoles 28/06/2017.**
 
-**1. ¿En qué trabajé ayer?
+**1. ¿En qué trabajé ayer?**
 
 Se han planteado mejoras a historias ya implementadas.
 
